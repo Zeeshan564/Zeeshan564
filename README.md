@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Zeeshan Aziz 👋
 
-<!--
-**Zeeshan564/Zeeshan564** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Artificial Intelligence student at Abasyn University Islamabad.
 
-Here are some ideas to get you started:
+## 🚀 Currently Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Thinkora** — an AI study companion built with Python and Streamlit that turns lecture notes into summaries, flashcards, and practice questions.
+
+## 🛠️ Skills
+
+- Python
+- pandas
+- scikit-learn
+- HTML / CSS
+- TypeScript basics
+
+## 🌱 Interests
+
+Artificial Intelligence, Machine Learning, Data Science, Deep Learning, and Generative AI.
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/zeeshan-aziz-b8b053340
+- GitHub: https://github.com/Zeeshan564
+
+**Code • Learn • Innovate**
